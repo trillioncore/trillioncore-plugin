@@ -1,6 +1,6 @@
 {
   "name": "trillioncore",
-  "version": "0.3.22-source.cf24a4430a1c",
+  "version": "0.3.22-source.388c72e0c17a",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.trillioncore.com/privacy",
   "homepage": "https://www.trillioncore.com",
@@ -13,5 +13,5 @@
     "name": "Trillioncore"
   },
   "displayName": "Trillioncore",
-  "icon": "./assets/tc-icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
