@@ -19,7 +19,7 @@ See `guidance` for `requiredDriveFiles`. Read applicable UUIDs live via
 Require matching ID, current version and complete, nonempty text.
 Report unavailable inputs and stop dependent work. Never use a namesake or copy.
 Save notes, policies and reports in TrillionDrive. Confirm destination and text.
-Preview, save with `expected_version`, then read back. Report failures. Never fall back to Core.
+Create: optional `text`. Edit: preview, save with `expected_version`. Then read back. Report errors. Never fall back to Core.
 
 When asked to log a session, write one log:
 `people/<handle>/sessions/YYYY-MM-DD-<slug>.md` with `## Summary`,
